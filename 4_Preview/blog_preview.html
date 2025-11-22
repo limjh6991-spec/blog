@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>네이버 블로그 포스팅 미리보기</title>
+    <style>
+        body {
+            font-family: 'Nanum Gothic', sans-serif;
+            background-color: #f2f4f7;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+        .blog-container {
+            width: 966px;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            padding: 50px;
+            box-sizing: border-box;
+        }
+        .post-header {
+            margin-bottom: 40px;
+            border-bottom: 1px solid #ebebeb;
+            padding-bottom: 20px;
+        }
+        .category {
+            color: #00c73c; /* Naver Green */
+            font-size: 13px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .post-title {
+            font-size: 26px;
+            font-weight: bold;
+            color: #333;
+            margin: 0;
+            line-height: 1.4;
+        }
+        .post-info {
+            font-size: 13px;
+            color: #888;
+            margin-top: 10px;
+        }
+        .post-content {
+            font-size: 16px;
+            line-height: 1.8;
+            color: #333;
+        }
+        .post-content p {
+            margin-bottom: 20px;
+            word-break: keep-all;
+        }
+        .post-content img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 30px auto;
+            border-radius: 4px;
+        }
+        .quote-box {
+            border-left: 3px solid #00c73c;
+            padding: 20px;
+            background-color: #f9f9f9;
+            margin: 30px 0;
+            font-style: italic;
+            color: #555;
+        }
+        .highlight {
+            color: #ff6b00; /* Warm Orange */
+            font-weight: bold;
+        }
+        .contact-box {
+            background-color: #f0f8ff;
+            border: 1px solid #d1e7ff;
+            padding: 20px;
+            text-align: center;
+            margin-top: 50px;
+            border-radius: 8px;
+        }
+        .contact-box strong {
+            font-size: 20px;
+            color: #0068c3;
+        }
+        /* Mockup UI elements */
+        .naver-bar {
+            text-align: right;
+            font-size: 12px;
+            color: #666;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="blog-container">
+        <!-- Header Mockup -->
+        <div class="naver-bar">
+            블로그 > <strong>추천 매물 (전원주택)</strong>
+        </div>
+
+        <div class="post-header">
+            <div class="category">추천 매물 (전원주택)</div>
+            <h1 class="post-title">[매매] 용인 양지면 숲세권 전원주택, 넓은 마당과 테라스가 있는 힐링 하우스</h1>
+            <div class="post-info">
+                <span>2024. 5. 20. 10:30</span> &middot; <span>양지지킴이</span>
+            </div>
+        </div>
+
+        <div class="post-content">
+            <p>안녕하세요, 양지면 전문 <strong>[부동산명]</strong>입니다.<br>
+            오늘은 양지면 <strong>OO리</strong>에 위치한, 그림 같은 전원주택을 소개합니다.</p>
+
+            <div class="quote-box">
+                "도심 속 소음에서 벗어나,<br>
+                오직 자연과 나만이 존재하는 공간을 꿈꾸시나요?"
+            </div>
+
+            <!-- Image 1: Exterior -->
+            <img src="modern_country_house_exterior_1763772639164.png" alt="전원주택 외관">
+            <p style="text-align: center; color: #888; font-size: 14px;">▲ 푸른 잔디마당이 매력적인 모던 스타일 전원주택</p>
+
+            <h3>🏠 매물 요약</h3>
+            <ul>
+                <li><strong>위치</strong>: 용인시 처인구 양지면 OO리</li>
+                <li><strong>대지면적</strong>: 150평 (도로지분 포함)</li>
+                <li><strong>건축면적</strong>: 45평 (2층 구조)</li>
+                <li><strong>매매가</strong>: <span class="highlight">X억 X천만 원</span></li>
+                <li><strong>특징</strong>: 남향 배치, 넓은 잔디마당, 태양광 설치</li>
+            </ul>
+
+            <hr style="border: 0; border-top: 1px dashed #ccc; margin: 40px 0;">
+
+            <h3>📸 현장 스케치</h3>
+
+            <p><strong>1. 햇살 가득한 거실</strong><br>
+            남향으로 설계되어 하루 종일 채광이 훌륭합니다. 층고가 높아 개방감이 느껴지네요.</p>
+            
+            <!-- Image 2: Living Room -->
+            <img src="bright_living_room_1763772657144.png" alt="거실 내부">
+
+            <p><strong>2. 2층 테라스 뷰</strong><br>
+            2층 테라스에서 바라보는 숲 뷰가 일품입니다. 아침에 커피 한 잔의 여유를 즐기기에 딱이죠.</p>
+
+            <!-- Image 3: Terrace -->
+            <img src="terrace_forest_view_1763772672193.png" alt="테라스 뷰">
+
+            <div class="quote-box" style="border-left: none; border-top: 3px solid #ff6b00;">
+                <h3>💡 전문가의 한마디</h3>
+                <p>이 매물은 <strong>양지IC에서 차량 10분 거리</strong>로 접근성이 좋으면서도,<br>
+                완벽한 숲세권을 누릴 수 있어 <strong>실거주 및 주말주택</strong>으로 강력 추천합니다.</p>
+            </div>
+
+            <p>더 자세한 내용이 궁금하시다면 언제든 연락 주세요!</p>
+
+            <div class="contact-box">
+                <p>용인 양지면 부동산 문의는?</p>
+                <strong>[부동산명] 010-XXXX-XXXX</strong><br>
+                <span style="font-size: 14px; color: #666;">경기도 용인시 처인구 양지면 XXX로 XX</span>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
